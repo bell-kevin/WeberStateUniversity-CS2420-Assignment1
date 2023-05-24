@@ -5,13 +5,21 @@ I will be utilizing GitHub classroom and CMake to assist you in your development
 The goal is for your workflow to use the following steps:
 
     1. Accept an assignment via GitHub.
+    
     2. Use your IDE (or some Git tool) to download the assignment (via a git clone).
+    
     3. Your IDE then automatically configures the assignment for you, perhaps after specifying some small options.
+    
     4. The assignment has the PDF in it for instructions.
+    
     5. You edit the .cpp file, then build and run until it passes all tests.
+    
     6. You commit and push/sync when done.
+    
     7. Check one more test. Let GitHub also run your program to double check for some other errors. If something didn't work, you have a bug to fix.  Go back to step 5.
+    
     8. Upon completion, send me the URL of the GitHub pull request.
+    
     9. My student grader or myself grades it according to the rubric.
 
 To begin:
